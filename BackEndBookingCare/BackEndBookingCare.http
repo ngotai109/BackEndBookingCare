@@ -1,0 +1,6 @@
+@BackEndBookingCare_HostAddress = http://localhost:5197
+
+GET {{BackEndBookingCare_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
