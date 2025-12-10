@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BackEndBookingCare")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e9d8c50ce564edcacf36fd77e43d7755bda6ef5")]
 [assembly: System.Reflection.AssemblyProductAttribute("BackEndBookingCare")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BackEndBookingCare")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
