@@ -10,5 +10,11 @@ namespace BackEndBookingCare.DTOs
         public string unit { set; get; }
 
         public string function { set; get; }
+
+        public DateTime creatAt { set; get; } = DateTime.Now;
+
+        public DateTime updateAt { set; get; } = DateTime.Now;
+
+        public string status { set; get; } = "Đang sử dụng ";
     }
 }
